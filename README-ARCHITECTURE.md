@@ -1,7 +1,3 @@
-# Architecture Guide
-
-This document describes how the application is assembled and how chat and document-ingestion requests move through it. For installation and general project information, see [README.md](README.md).
-
 ## System overview
 
 ```mermaid
